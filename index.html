@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Pepper | The 23 Flavor Blend</title>
+  <meta name="description" content="Discover the unique 23-flavor blend of Dr Pepper. Find your flavor, locate a store near you, and join the Dr Pepper community.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar transparent" id="navbar">
+    <a href="/" class="navbar-brand" data-link>DR PEPPER</a>
+    
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <i data-lucide="menu"></i>
+    </button>
+
+    <nav class="navbar-nav" id="navbarNav">
+      <a href="/products" data-link>Products</a>
+      <a href="/flavor-finder" data-link>Flavor Finder</a>
+      <a href="/story" data-link>Our Story</a>
+      <a href="/recipes" data-link>Recipes</a>
+      <a href="/promotions" data-link>Promotions</a>
+    </nav>
+    
+    <div class="navbar-cta">
+      <a href="/where-to-buy" class="btn btn-primary" data-link>Find a Store</a>
+    </div>
+  </header>
+
+  <!-- Main Content (Managed by JS Router) -->
+  <main id="app">
+    <!-- View content injected here -->
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="/products" data-link>All Products</a></li>
+            <li><a href="/flavor-finder" data-link>Flavor Finder</a></li>
+            <li><a href="/story" data-link>Our Story</a></li>
+            <li><a href="/recipes" data-link>Recipes</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support & Info</h4>
+          <ul class="footer-links">
+            <li><a href="/faq" data-link>FAQ</a></li>
+            <li><a href="/contact" data-link>Contact Us</a></li>
+            <li><a href="/where-to-buy" data-link>Where to Buy</a></li>
+            <li><a href="/sustainability" data-link>Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Join the Blend</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 0.5rem; opacity: 0.8;">Get exclusive offers and news.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Email address" class="newsletter-input" required aria-label="Email address">
+            <button type="submit" class="btn btn-secondary newsletter-btn">Sign Up</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr Pepper/Seven Up, Inc. All Rights Reserved. (Placeholder)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js" type="module"></script>
+</body>
+</html>
